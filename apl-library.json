@@ -1,0 +1,20 @@
+{
+  "name": "langdetect",
+  "package": "langdetect",
+  "version": "1.0.0",
+  "title": "مكتبة langdetect — كشف لغة النص للغة APL",
+  "description": "كشف لغة النص. كلمات عربية للغة APL تلف حزمة langdetect.",
+  "entry": "langdetect_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langdetect"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langdetect"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langdetect"
+}
